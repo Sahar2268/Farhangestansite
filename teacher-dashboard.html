@@ -1,0 +1,234 @@
+.section-header {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            padding: 15px 20px;
+        }
+
+        .section-header h3 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            margin: 0;
+            font-size: 1.3em;
+        }
+
+        .classes-list,
+        .assignments-list,
+        .courses-list,
+        .messages-list {
+            padding: 20px;
+        }
+
+        .class-item,
+        .assignment-item,
+        .course-item,
+        .message-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 15px;
+        }
+
+        .class-item:last-child,
+        .assignment-item:last-child,
+        .course-item:last-child,
+        .message-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .class-item h4,
+        .assignment-item h4,
+        .course-item h4,
+        .message-item h4 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #333;
+            margin: 0 0 10px 0;
+            font-size: 1.1em;
+        }
+
+        .assignment-date,
+        .assignment-status,
+        .course-instructor,
+        .course-status,
+        .message-content,
+        .message-time {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            color: #666;
+            font-size: 0.9em;
+            margin: 5px 0;
+        }
+
+        .class-btn,
+        .assignment-btn,
+        .course-btn {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 10px;
+        }
+
+        .class-btn:hover,
+        .assignment-btn:hover,
+        .course-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+
+        .announcements-section {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .announcements-list {
+            padding: 20px;
+        }
+
+        .announcement-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 15px;
+        }
+
+        .announcement-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .announcement-item h4 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #333;
+            margin: 0 0 10px 0;
+            font-size: 1.1em;
+        }
+
+        .announcement-item p {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            color: #666;
+            margin: 5px 0;
+            font-size: 1em;
+        }
+
+        .announcement-date {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            color: #999;
+            font-size: 0.8em;
+        }
+
+        #logout-btn {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 25px;
+        }
+
+        #logout-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* واکنش‌گرایی */
+        @media (max-width: 768px) {
+            .header-top {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<h3><i class="fas fa-chalkboard-teacher"></i> کلاس‌های من</h3>
+                            </div>
+                            <div class="classes-list">
+                                <div class="class-item">
+                                    <h4>پایه اول - کلاس الف</h4>
+                                    <p>دانش‌آموزان: 25 نفر</p>
+                                    <p>جلسه بعدی: فردا ساعت 8:00</p>
+                                    <button class="class-btn">مشاهده کلاس</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- تکالیف -->
+                        <div class="dashboard-section">
+                            <div class="section-header">
+                                <h3><i class="fas fa-tasks"></i> تکالیف و تمرین‌ها</h3>
+                            </div>
+                            <div class="assignments-list">
+                                <div class="assignment-item">
+                                    <h4>ریاضی - جمع و تفریق</h4>
+                                    <p class="assignment-date">مهلت: 1403/02/20</p>
+                                    <p class="assignment-status">ارسال‌شده: 20 از 25</p>
+                                    <button class="assignment-btn">مدیریت تکلیف</button>
+                                </div>
+                                <div class="assignment-item">
+                                    <h4>فارسی - خواندن جملات</h4>
+                                    <p class="assignment-date">مهلت: 1403/02/22</p>
+                                    <p class="assignment-status">ارسال‌شده: 15 از 25</p>
+                                    <button class="assignment-btn">مدیریت تکلیف</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- آموزش‌های مجازی -->
+                        <div class="dashboard-section">
+                            <div class="section-header">
+                                <h3><i class="fas fa-laptop"></i> آموزش‌های مجازی</h3>
+                            </div>
+                            <div class="courses-list">
+                                <div class="course-item">
+                                    <h4>روش‌های نوین تدریس</h4>
+                                    <p class="course-instructor">مدرس: دکتر احمدی</p>
+                                    <p class="course-status">وضعیت: در حال برگزاری</p>
+                                    <button class="course-btn">ورود به کلاس</button>
+                                </div>
+                                <div class="course-item">
+                                    <h4>مدیریت کلاس</h4>
+                                    <p class="course-instructor">مدرس: استاد محمدی</p>
+                                    <p class="course-status">وضعیت: ثبت‌نام باز</p>
+                                    <button class="course-btn">ثبت‌نام</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- پیام‌ها -->
+                        <div class="dashboard-section">
+                            <div class="section-header">
+                                <h3><i class="fas fa-envelope"></i> پیام‌های جدید</h3>
+                            </div>
+                            <div class="messages-list">
+                                <div class="message-item">
+                                    <h4>مدیریت مدرسه</h4>
+                                    <p class="message-content">جلسه هفتگی معلمان فردا ساعت 16:00</p>
+                                    <p class="message-time">2 ساعت پیش</p>
+                                </div>
+                                <div class="message-item">
+<script>
+        // خروج از سیستم
+        document.getElementById('logout-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            if (confirm('آیا مطمئن هستید که می‌خواهید از سیستم خارج شوید؟')) {
+                window.location.href = '../login.html';
+            }
+        });
+    </script>
+</body>
+</html>

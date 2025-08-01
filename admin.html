@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل مدیریت - دبستان فرهنگستان</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="admin-body">
+    <!-- هدر مدیریت -->
+    <header class="admin-header">
+        <div class="container">
+            <div class="admin-header-content">
+                <div class="admin-logo">
+                    <img src="../images/icons/book.png" alt="لوگو" class="admin-icon">
+                    <h1>پنل مدیریت دبستان فرهنگستان</h1>
+                </div>
+                <div class="admin-user">
+                    <span><i class="fas fa-user"></i> مدیر سیستم</span>
+                    <a href="../index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> خروج</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- منوی کناری -->
+    <div class="admin-container">
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="#dashboard" class="active">
+                            <i class="fas fa-chart-line"></i>
+                            <span>داشبورد</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#students">
+                            <i class="fas fa-users"></i>
+                            <span>دانش‌آموزان</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#teachers">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <span>معلمان</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#registrations">
+                            <i class="fas fa-file-alt"></i>
+                            <span>ثبت‌نام‌ها</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#courses">
+                            <i class="fas fa-laptop"></i>
+                            <span>آموزش‌های مجازی</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contacts">
+                            <i class="fas fa-envelope"></i>
+                            <span>پیام‌ها</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#announcements">
+                            <i class="fas fa-bullhorn"></i>
+                            <span>اطلاعیه‌ها</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#settings">
+                            <i class="fas fa-cog"></i>
+                            <span>تنظیمات</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- محتوای اصلی -->
+        <main class="admin-main">
+            <!-- داشبورد -->
+            <section id="dashboard" class="admin-section active">
+                <div class="section-header">
+                    <h2><i class="fas fa-chart-line"></i> داشبورد</h2>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon students-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>125</h3>
+                            <p>دانش‌آموز</p>
+</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon teachers-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>معلم</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon registrations-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>24</h3>
+                            <p>ثبت‌نام جدید</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon courses-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>5</h3>
+                            <p>آموزش مجازی</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- جدول آخرین ثبت‌نام‌ها -->
+                <div class="recent-registrations">
+                    <h3><i class="fas fa-clock"></i> آخرین ثبت‌نام‌ها</h3>
+                    <div class="table-container">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>نام کودک</th>
+                                    <th>سن</th>
+                                    <th>پایه</th>
+                                    <th>والدین</th>
+                                    <th>تاریخ</th>
+                                    <th>وضعیت</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>علی محمدی</td>
+                                    <td>6 سال</td>
+                                    <td>پایه اول</td>
+                                    <td>احمد محمدی</td>
+                                    <td>1403/02/15</td>
+                                    <td><span class="status pending">در انتظار</span></td>
+                                </tr>
+                                <tr>
+                                    <td>سارا احمدی</td>
+                                    <td>5 سال</td>
+                                    <td>پیش دبستان</td>
+                                    <td>مریم احمدی</td>
+                                    <td>1403/02/14</td>
+                                    <td><span class="status accepted">تایید شده</span></td>
+                                </tr>
+                                <tr>
+                                    <td>حسین رضایی</td>
+                                    <td>7 سال</td>
+                                    <td>پایه دوم</td>
+                                    <td>مرتضی رضایی</td>
+                                    <td>1403/02/13</td>
+                                    <td><span class="status rejected">رد شده</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- آمار آموزش‌های مجازی -->
+                <div class="virtual-courses-stats">
+                    <h3><i class="fas fa-laptop"></i> آمار آموزش‌های مجازی معلمان</h3>
+                    <div class="courses-stats-grid">
+                        <div class="course-stat-card">
+<h4>روش‌های نوین تدریس</h4>
+                            <p>شرکت‌کنندگان: 8 از 12 معلم</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 67%;"></div>
+                            </div>
+                        </div>
+                        <div class="course-stat-card">
+                            <h4>مدیریت کلاس</h4>
+                            <p>شرکت‌کنندگان: 10 از 12 معلم</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 83%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- دانش‌آموزان -->
+            <section id="students" class="admin-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-users"></i> لیست دانش‌آموزان</h2>
+                    <button class="add-btn"><i class="fas fa-plus"></i> افزودن دانش‌آموز</button>
+                </div>
+                
+                <div class="search-box">
+                    <input type="text" placeholder="جستجوی دانش‌آموز...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>کد</th>
+                                <th>نام و نام خانوادگی</th>
+                                <th>سن</th>
+                                <th>پایه</th>
+                                <th>والدین</th>
+                                <th>تلفن</th>
+                                <th>عملیات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>001</td>
+                                <td>علی محمدی</td>
+                                <td>6 سال</td>
+                                <td>پایه اول</td>
+                                <td>احمد محمدی</td>
+                                <td>09123456789</td>
+                                <td>
+                                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>002</td>
+                                <td>سارا احمدی</td>
+                                <td>5 سال</td>
+                                <td>پیش دبستان</td>
+                                <td>مریم احمدی</td>
+                                <td>09123456788</td>
+                                <td>
+                                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- معلمان -->
+            <section id="teachers" class="admin-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-chalkboard-teacher"></i> لیست معلمان</h2>
+                    <button class="add-btn"><i class="fas fa-plus"></i> افزودن معلم</button>
+                </div>
+                
+                <div class="search-box">
+                    <input type="text" placeholder="جستجوی معلم...">
+                    <button><i class="fas fa-search"></i></button>
+</div>
+                
+                <div class="table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>کد پرسنلی</th>
+                                <th>نام و نام خانوادگی</th>
+                                <th>پایه</th>
+                                <th>تجربه</th>
+                                <th>تلفن</th>
+                                <th>وضعیت</th>
+                                <th>عملیات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>T001</td>
+                                <td>آقای رضایی</td>
+                                <td>پایه اول</td>
+                                <td>5 سال</td>
+                                <td>09123456787</td>
+                                <td><span class="status accepted">فعال</span></td>
+                                <td>
+                                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>T002</td>
+                                <td>خانم محمدی</td>
+                                <td>پیش دبستان</td>
+                                <td>3 سال</td>
+                                <td>09123456786</td>
+                                <td><span class="status pending">در انتظار</span></td>
+                                <td>
+                                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- آموزش‌های مجازی -->
+            <section id="courses" class="admin-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-laptop"></i> آموزش‌های مجازی معلمان</h2>
+                    <button class="add-btn"><i class="fas fa-plus"></i> افزودن آموزش</button>
+                </div>
+                
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-header">
+                            <h3>روش‌های نوین تدریس</h3>
+                            <span class="course-status active">در حال برگزاری</span>
+                        </div>
+                        <div class="course-info">
+                            <p><i class="fas fa-user"></i> مدرس: دکتر احمدی</p>
+                            <p><i class="fas fa-calendar"></i> مدت زمان: 20 ساعت</p>
+                            <p><i class="fas fa-users"></i> شرکت‌کنندگان: 8 نفر</p>
+                        </div>
+                        <div class="course-actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i> ویرایش</button>
+                            <button class="view-btn"><i class="fas fa-eye"></i> مشاهده</button>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card">
+                        <div class="course-header">
+                            <h3>مدیریت کلاس</h3>
+                            <span class="course-status upcoming">ثبت‌نام باز</span>
+                        </div>
+                        <div class="course-info">
+                            <p><i class="fas fa-user"></i> مدرس: استاد محمدی</p>
+<p><i class="fas fa-calendar"></i> مدت زمان: 15 ساعت</p>
+                            <p><i class="fas fa-users"></i> شرکت‌کنندگان: 10 نفر</p>
+                        </div>
+                        <div class="course-actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i> ویرایش</button>
+                            <button class="view-btn"><i class="fas fa-eye"></i> مشاهده</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- اطلاعیه‌ها -->
+            <section id="announcements" class="admin-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-bullhorn"></i> اطلاعیه‌ها</h2>
+                    <button class="add-btn"><i class="fas fa-plus"></i> افزودن اطلاعیه</button>
+                </div>
+                
+                <div class="announcements-container">
+                    <div class="announcement-card">
+                        <div class="announcement-header">
+                            <h3>برنامه آزمون میان ترم</h3>
+                            <span class="announcement-date">1403/02/15</span>
+                        </div>
+                        <div class="announcement-content">
+                            <p>آزمون‌های میان ترم از تاریخ 1403/02/25 شروع می‌شود. لطفاً برنامه نهایی را از پورتال دانلود کنید.</p>
+                        </div>
+                        <div class="announcement-actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i> ویرایش</button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i> حذف</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- تنظیمات -->
+            <section id="settings" class="admin-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-cog"></i> تنظیمات</h2>
+                </div>
+                
+                <div class="settings-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="general">عمومی</button>
+                        <button class="tab-btn" data-tab="users">کاربران</button>
+                        <button class="tab-btn" data-tab="notifications">اعلان‌ها</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="general-tab">
+                        <div class="settings-form">
+                            <div class="form-group">
+                                <label>نام مدرسه:</label>
+                                <input type="text" value="دبستان و پیش دبستان غیر دولتی فرهنگستان">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>آدرس:</label>
+                                <input type="text" value="اهواز، خیابان اصلی فرهنگشهر، روبروی رشد ۷">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>تلفن:</label>
+                                <input type="text" value="061-XXXXXXX">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>ایمیل:</label>
+                                <input type="email" value="info@farhangestan.ir">
+                            </div>
+                            
+                            <button class="save-btn">ذخیره تغییرات</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+<style>
+        /* استایل داشبورد مدیریت */
+        .admin-body {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            direction: rtl;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            min-height: 100vh;
+        }
+
+        .admin-header {
+            background: linear-gradient(135deg, #333 0%, #667EEA 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .admin-header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .admin-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .admin-icon {
+            width: 50px;
+            height: 50px;
+        }
+
+        .admin-header h1 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.8em;
+            margin: 0;
+        }
+
+        .admin-user {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logout-btn {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            transition: all 0.3s;
+        }
+
+        .logout-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .admin-container {
+            display: flex;
+            min-height: calc(100vh - 120px);
+        }
+
+        .sidebar {
+            width: 250px;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            padding: 20px 0;
+        }
+
+        .sidebar-nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar-nav li {
+            margin-bottom: 5px;
+        }
+
+        .sidebar-nav a {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: #333;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            border-right: 4px solid transparent;
+        }
+
+        .sidebar-nav a:hover,
+        .sidebar-nav a.active {
+            background: linear-gradient(90deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            border-right: 4px solid #FF6B6B;
+        }
+
+        .admin-main {
+            flex: 1;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            overflow-y: auto;
+        }
+
+        .admin-section {
+            display: none;
+        }
+
+        .admin-section.active {
+            display: block;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #667EEA;
+        }
+
+        .section-header h2 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #667EEA;
+            font-size: 1.8em;
+            margin: 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: transform 0.3s;
+        }
+.stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            color: white;
+        }
+
+        .students-icon {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+        }
+
+        .teachers-icon {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+        }
+
+        .registrations-icon {
+            background: linear-gradient(135deg, #4ECDC4 0%, #44A08D 100%);
+        }
+
+        .courses-icon {
+            background: linear-gradient(135deg, #FFD166 0%, #06D6A0 100%);
+        }
+
+        .stat-info h3 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.8em;
+            margin: 0;
+            color: #333;
+        }
+
+        .stat-info p {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            margin: 5px 0 0 0;
+            color: #666;
+            font-size: 1em;
+        }
+
+        .table-container {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .admin-table th,
+        .admin-table td {
+            padding: 15px;
+            text-align: right;
+            border-bottom: 1px solid #eee;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+        }
+
+        .admin-table th {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.1em;
+        }
+
+        .admin-table tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .status {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 0.9em;
+        }
+
+        .status.pending {
+            background-color: #FFD166;
+            color: #333;
+        }
+
+        .status.accepted {
+            background-color: #06D6A0;
+            color: white;
+        }
+
+        .status.rejected {
+            background-color: #FF6B6B;
+            color: white;
+        }
+
+        .add-btn,
+        .edit-btn,
+        .delete-btn,
+        .accept-btn,
+        .reject-btn,
+        .reply-btn,
+        .save-btn,
+        .view-btn {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            transition: all 0.3s;
+            font-size: 0.9em;
+        }
+
+        .add-btn {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+        }
+
+        .edit-btn {
+            background-color: #4ECDC4;
+            color: white;
+        }
+
+        .delete-btn {
+            background-color: #FF6B6B;
+            color: white;
+        }
+
+        .view-btn {
+            background-color: #667EEA;
+            color: white;
+        }
+
+        .accept-btn {
+            background-color: #06D6A0;
+            color: white;
+        }
+
+        .reject-btn {
+            background-color: #FF6B6B;
+            color: white;
+        }
+
+        .reply-btn {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+        }
+
+        .save-btn {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+            color: white;
+            padding: 12px 30px;
+            font-size: 1.1em;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+.search-box {
+            display: flex;
+            margin-bottom: 20px;
+            max-width: 400px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 0 25px 25px 0;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        .search-box button {
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            border: none;
+            border-radius: 25px 0 0 25px;
+            cursor: pointer;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+        }
+
+        /* آمار آموزش‌های مجازی */
+        .virtual-courses-stats {
+            margin-top: 30px;
+        }
+
+        .virtual-courses-stats h3 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #667EEA;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+        }
+
+        .courses-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .course-stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .course-stat-card h4 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #333;
+            margin: 0 0 15px 0;
+        }
+
+        .course-stat-card p {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            color: #666;
+            margin: 10px 0;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background-color: #eee;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667EEA, #8BC34A);
+            border-radius: 5px;
+        }
+
+        /* کارت‌های آموزش */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .course-header {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .course-header h3 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            margin: 0;
+            font-size: 1.2em;
+        }
+
+        .course-status {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 0.8em;
+        }
+
+        .course-status.active {
+            background-color: #06D6A0;
+        }
+
+        .course-status.upcoming {
+            background-color: #FFD166;
+            color: #333;
+        }
+
+        .course-info {
+            padding: 20px;
+        }
+
+        .course-info p {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            margin: 10px 0;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .course-actions {
+            padding: 0 20px 20px 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        /* اطلاعیه‌ها */
+        .announcements-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+        }
+
+        .announcement-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-right: 4px solid #667EEA;
+        }
+.announcement-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .announcement-header h3 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #333;
+            margin: 0;
+            font-size: 1.2em;
+        }
+
+        .announcement-date {
+            color: #666;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            font-size: 0.9em;
+        }
+
+        .announcement-content {
+            padding: 20px;
+        }
+
+        .announcement-content p {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .announcement-actions {
+            padding: 0 20px 20px 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        /* تب‌های تنظیمات */
+        .settings-tabs {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .tab-buttons {
+            display: flex;
+            border-bottom: 2px solid #eee;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            background: #f8f8f8;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+        }
+
+        .tab-btn:hover:not(.active) {
+            background: #e8e8e8;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 30px;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .settings-form {
+            max-width: 600px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.1em;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        .form-group input:focus {
+            border-color: #667EEA;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        /* واکنش‌گرایی */
+        @media (max-width: 768px) {
+            .admin-container {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                width: 100%;
+                padding: 10px 0;
+            }
+            
+            .sidebar-nav a {
+                padding: 10px 15px;
+                font-size: 1em;
+            }
+            
+            .admin-main {
+                padding: 15px;
+            }
+            
+            .section-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .search-box {
+                max-width: 100%;
+            }
+            
+            .courses-stats-grid,
+            .courses-grid,
+            .announcements-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .admin-table {
+                font-size: 0.9em;
+            }
+            
+            .admin-table th,
+            .admin-table td {
+                padding: 10px 5px;
+            }
+            
+            .tab-buttons {
+                flex-direction: column;
+            }
+        }
+@media (max-width: 480px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .course-header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            
+            .course-actions,
+            .announcement-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+    <script>
+        // ناوبری بین بخش‌ها
+        document.querySelectorAll('.sidebar-nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // حذف کلاس active از همه
+                document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.remove('active'));
+                document.querySelectorAll('.admin-section').forEach(section => section.classList.remove('active'));
+                
+                // اضافه کردن کلاس active به لینک کلیک‌شده
+                this.classList.add('active');
+                
+                // نمایش بخش مربوطه
+                const target = this.getAttribute('href').substring(1);
+                document.getElementById(target).classList.add('active');
+            });
+        });
+
+        // تب‌های تنظیمات
+        document.querySelectorAll('.tab-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                // حذف کلاس active از همه
+                document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+                
+                // اضافه کردن کلاس active به تب کلیک‌شده
+                this.classList.add('active');
+                
+                // نمایش محتوای مربوطه
+                const tab = this.getAttribute('data-tab');
+                document.getElementById(${tab}-tab).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

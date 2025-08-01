@@ -1,0 +1,646 @@
+/* تنظیمات پایه */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* پس‌زمینه ثابت برای همه صفحات */
+html {
+    background-image: url('../images/backgrounds/hands-paint.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100%;
+}
+
+body {
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+    line-height: 1.6;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* تعریف فونت‌های فارسی */
+@font-face {
+    font-family: 'B Nazanin';
+    src: url('../fonts/bnazanin.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'B Titr';
+    src: url('../fonts/btitr.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* هدر */
+.main-header {
+    background: linear-gradient(135deg, #667EEA 0%, #FFC0CB 100%);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.header-content {
+    position: relative;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.language-toggle {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.lang-btn {
+    background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lang-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.header-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.main-header h1 {
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.main-header p {
+    font-size: 1.3em;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+}
+
+/* پیام مهم چشمک‌زن */
+.important-notice {
+    background: linear-gradient(45deg, #FFD700, #FFA500, #FF4500);
+    padding: 15px 0;
+    text-align: center;
+    animation: blink 2s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.notice-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.notice-text {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* منو */
+.main-nav {
+    background-color: #F4D35E;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: #333;
+    text-decoration: none;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.2em;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #667EEA;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* اسلایدر */
+.slider-section {
+    padding: 30px 0;
+}
+
+.slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0;
+}
+
+.slider img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.slider img:hover {
+    transform: scale(1.05);
+}
+
+/* بخش خوش‌آمدگویی */
+.welcome-section {
+    padding: 50px 0;
+}
+
+.welcome-box {
+    background: linear-gradient(135deg, #8BC34A 0%, #667EEA 100%);
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.welcome-box h2 {
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 2.3em;
+    margin-bottom: 20px;
+}
+
+.welcome-box p {
+    font-size: 1.2em;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    opacity: 0.9;
+}
+
+/* بخش خدمات */
+.features-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px 0;
+}
+
+.feature-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    border: 3px solid #FFC0CB;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+}
+
+.feature-box h3 {
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    color: #667EEA;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.feature-box p {
+    color: #666;
+    font-size: 1.1em;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+}
+
+/* نظرسنجی */
+.poll-section {
+    padding: 40px 0;
+    margin: 30px 0;
+}
+
+.poll-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 3px solid #667EEA;
+}
+
+.poll-container h3 {
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    color: #667EEA;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.4em;
+}
+
+.poll-option {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.poll-option input[type="radio"] {
+    width: 18px;
+    height: 18px;
+}
+
+.poll-option label {
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+.poll-btn,
+.poll-results-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: all 0.3s;
+}
+
+.poll-btn {
+    background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+    color: white;
+}
+
+.poll-results-btn {
+    background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+    color: white;
+}
+
+.poll-btn:hover,
+.poll-results-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* بخش تماس سریع */
+.quick-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 0;
+    background-color: #FFF9C4;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.contact-box h3 {
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    color: #667EEA;
+    margin-bottom: 10px;
+    font-size: 1.4em;
+}
+
+.contact-box p {
+    margin: 5px 0;
+    font-weight: bold;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    font-size: 1.1em;
+}
+
+.register-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #667EEA 0%, #FF6B6B 100%);
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.3em;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.register-btn:hover {
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* فوتر */
+footer {
+    background: linear-gradient(135deg, #333 0%, #667EEA 100%);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    font-size: 1.1em;
+    opacity: 0.8;
+}
+
+/* استایل صفحه ورود */
+.login-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 3px solid #FFC0CB;
+}
+
+.login-header {
+    margin-bottom: 30px;
+}
+
+.login-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.login-box h2 {
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    color: #667EEA;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    color: #666;
+    font-size: 1.1em;
+}
+
+.login-tabs {
+    display: flex;
+    margin: 20px 0;
+    border-bottom: 2px solid #ddd;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background: #f0f0f0;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tab-btn.active {
+    background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+    color: white;
+}
+
+.tab-btn:hover:not(.active) {
+    background: #e0e0e0;
+}
+
+.login-form {
+    display: none;
+}
+
+.login-form.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.1em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #667EEA;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #667EEA 0%, #FF6B6B 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: 'B Titr', Tahoma, Arial, sans-serif;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.login-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.login-links a {
+    color: #667EEA;
+    text-decoration: none;
+    font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+    font-size: 1em;
+    transition: color 0.3s;
+}
+
+.login-links a:hover {
+    color: #FF6B6B;
+}
+
+/* واکنش‌گرایی */
+@media (max-width: 768px) {
+    .main-header h1 {
+        font-size: 2em;
+    }
+    
+    .header-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .language-toggle {
+        position: static;
+        margin-top: 10px;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .features-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .quick-contact {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .slider {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .slider img {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .login-box {
+        padding: 20px;
+        margin: 20px;
+    }
+    
+    .login-tabs {
+        flex-direction: column;
+    }
+    
+    .tab-btn {
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .login-links {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .notice-content {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 1em;
+    }
+    
+    .poll-option {
+        flex-direction: row-reverse;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .form-buttons {
+        flex-direction: column;
+    }
+}
+
+/* انیمیشن‌های جذاب */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.header-icon,
+.login-icon {
+    animation: float 3s ease-in-out infinite;
+}

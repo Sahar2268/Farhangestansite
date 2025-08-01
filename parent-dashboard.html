@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد اولیاء - دبستان فرهنگستان</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <header class="main-header">
+            <div class="container">
+                <div class="header-content">
+                    <h1>داشبورد اولیاء</h1>
+                    <p>دبستان و پیش دبستان غیر دولتی فرهنگستان</p>
+                </div>
+            </div>
+        </header>
+
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="../index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                    <li><a href="../login.html" class="active">داشبورد</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main>
+            <div class="container">
+                <div class="dashboard-welcome">
+                    <h2><i class="fas fa-user"></i> خوش آمدید، خانم محمدی</h2>
+                    <p>دانش‌آموز: علی محمدی - پایه اول</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-book"></i> وضعیت تحصیلی</h3>
+                        <p>میانگین نمرات: 18.5</p>
+                        <p>رتبه کلاسی: 3 از 25</p>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-calendar"></i> برنامه هفتگی</h3>
+                        <p>روزهای حضور: شنبه تا چهارشنبه</p>
+                        <p>ساعت: 7:00 تا 14:00</p>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-bell"></i> اطلاعیه‌ها</h3>
+                        <p>3 اطلاعیه جدید</p>
+                        <a href="#">مشاهده همه</a>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-comments"></i> تماس با معلم</h3>
+                        <p>معلم کلاس: آقای رضایی</p>
+                        <button class="contact-btn">ارسال پیام</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <p>&copy; 1404 دبستان و پیش دبستان غیر دولتی فرهنگستان - اهواز</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <style>
+        .dashboard-welcome {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        .dashboard-welcome h2 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            margin-bottom: 10px;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 2px solid #667EEA;
+            transition: transform 0.3s;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .dashboard-card h3 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #667EEA;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+.contact-btn {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</body>
+</html>

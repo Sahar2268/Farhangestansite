@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود کاربران - دبستان و پیش دبستان غیر دولتی فرهنگستان</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <img src="images/icons/book.png" alt="لوگو" class="login-icon">
+                <h2>ورود به پنل کاربران</h2>
+                <p>دبستان و پیش دبستان غیر دولتی فرهنگستان</p>
+            </div>
+            
+            <div class="login-tabs">
+                <button class="tab-btn active" data-tab="parent">اولیاء</button>
+                <button class="tab-btn" data-tab="teacher">معلمان</button>
+                <button class="tab-btn" data-tab="admin">مدیریت</button>
+            </div>
+            
+            <form class="login-form active" id="parent-form">
+                <div class="form-group">
+                    <label for="parent-username">کد دانش‌آموز</label>
+                    <input type="text" id="parent-username" name="username" placeholder="کد دانش‌آموز را وارد کنید" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="parent-password">رمز عبور</label>
+                    <input type="password" id="parent-password" name="password" placeholder="رمز عبور" required>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" class="login-btn">ورود اولیاء</button>
+                </div>
+            </form>
+            
+            <form class="login-form" id="teacher-form" style="display: none;">
+                <div class="form-group">
+                    <label for="teacher-username">کد پرسنلی</label>
+                    <input type="text" id="teacher-username" name="username" placeholder="کد پرسنلی خود را وارد کنید" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="teacher-password">رمز عبور</label>
+                    <input type="password" id="teacher-password" name="password" placeholder="رمز عبور" required>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" class="login-btn">ورود معلمان</button>
+                </div>
+            </form>
+            
+            <form class="login-form" id="admin-form" style="display: none;">
+                <div class="form-group">
+                    <label for="admin-username">نام کاربری</label>
+                    <input type="text" id="admin-username" name="username" placeholder="نام کاربری مدیریت" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="admin-password">رمز عبور</label>
+                    <input type="password" id="admin-password" name="password" placeholder="رمز عبور مدیریت" required>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" class="login-btn">ورود مدیریت</button>
+                </div>
+            </form>
+            
+            <div class="login-links">
+                <a href="index.html">← بازگشت به صفحه اصلی</a>
+                <a href="#" id="forgot-password">رمز عبور را فراموش کردم</a>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        /* استایل صفحه ورود */
+        .login-body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            direction: rtl;
+            margin: 0;
+            padding: 0;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+        }
+.login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 3px solid #FFC0CB;
+        }
+
+        .login-header {
+            margin-bottom: 30px;
+        }
+
+        .login-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+        }
+
+        .login-box h2 {
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            color: #667EEA;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .login-box p {
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .login-tabs {
+            display: flex;
+            margin: 20px 0;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            background: #f0f0f0;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667EEA 0%, #8BC34A 100%);
+            color: white;
+        }
+
+        .tab-btn:hover:not(.active) {
+            background: #e0e0e0;
+        }
+
+        .login-form {
+            display: none;
+        }
+
+        .login-form.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.1em;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus {
+            border-color: #667EEA;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667EEA 0%, #FF6B6B 100%);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-family: 'B Titr', Tahoma, Arial, sans-serif;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .login-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .login-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .login-links a {
+            color: #667EEA;
+            text-decoration: none;
+            font-family: 'B Nazanin', Tahoma, Arial, sans-serif;
+            font-size: 1em;
+            transition: color 0.3s;
+        }
+
+        .login-links a:hover {
+            color: #FF6B6B;
+        }
+
+        /* واکنش‌گرایی */
+        @media (max-width: 480px) {
+            .login-box {
+                padding: 20px;
+                margin: 20px;
+            }
+            
+            .login-tabs {
+                flex-direction: column;
+            }
+            
+            .tab-btn {
+                border-bottom: 1px solid #ddd;
+            }
+            
+            .login-links {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+<script>
+        // تب‌های ورود
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const loginForms = document.querySelectorAll('.login-form');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // حذف کلاس active از همه
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    loginForms.forEach(form => form.classList.remove('active'));
+                    
+                    // اضافه کردن کلاس active به تب کلیک‌شده
+                    this.classList.add('active');
+                    
+                    // نمایش فرم مربوطه
+                    const tab = this.getAttribute('data-tab');
+                    document.getElementById(`${tab}-form`).classList.add('active');
+                });
+            });
+        });
+        
+        // فرم‌های ورود
+        document.addEventListener('DOMContentLoaded', function() {
+            // فرم اولیا
+            const parentForm = document.getElementById('parent-form');
+            if (parentForm) {
+                parentForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    window.location.href = 'pages/parent-dashboard.html';
+                });
+            }
+            
+            // فرم معلمان
+            const teacherForm = document.getElementById('teacher-form');
+            if (teacherForm) {
+                teacherForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    window.location.href = 'pages/teacher-dashboard.html';
+                });
+            }
+            
+            // فرم مدیریت
+            const adminForm = document.getElementById('admin-form');
+            if (adminForm) {
+                adminForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    window.location.href = 'pages/admin.html';
+                });
+            }
+        });
+        
+        // فراموشی رمز عبور
+        document.addEventListener('DOMContentLoaded', function() {
+            const forgotPassword = document.getElementById('forgot-password');
+            if (forgotPassword) {
+                forgotPassword.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('لینک بازیابی رمز عبور به ایمیل شما ارسال شد');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
